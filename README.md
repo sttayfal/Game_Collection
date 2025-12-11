@@ -14,3 +14,23 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+# 📱 Lab_po_Flutter
+
+Учебный проект на Flutter. Приложение демонстрирует работу с интерфейсом, навигацией и обработкой данных.
+
+## 🚀 Возможности
+- Навигация между экранами
+- Работа с формами и списками
+- Поддержка адаптивного интерфейса
+
+## 🖼️ Скриншоты
+
+### Главное окно
+![Главное окно](screenshot/main_screen.png)
+
+### Список элементов
+![Список](screenshot/list_screen.png)
+
+---
+
+
